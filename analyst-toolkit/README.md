@@ -11,6 +11,8 @@ Two small Streamlit utilities that solve recurring analyst friction — fast fil
 
 ### `docuploader.py` — CSV / Excel Explorer
 
+![CSV Explorer](./images/02-csv-explorer-intro.png)
+
 Drop in a CSV or Excel file and get an immediate tabbed view: preview, schema, filter (with type-aware widgets), and stats (numeric summary + quick chart).
 
 **What it does**
@@ -28,6 +30,8 @@ Drop in a CSV or Excel file and get an immediate tabbed view: preview, schema, f
 ---
 
 ### `multisheetjoin.py` — Multi-Sheet Excel Joiner
+
+![Multi-Sheet Joiner](./images/01-multisheet-joiner-intro.png)
 
 Drop in an `.xlsx` with multiple sheets. The app picks a fact table (defaults to the largest), then auto-detects join keys by comparing column names *and* value overlap across sheets. You select which suggested joins to apply, and it builds a merged frame you can preview, filter, pivot, chart, and export.
 
